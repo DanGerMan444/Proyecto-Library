@@ -37,7 +37,7 @@ public class Usuario {
         this.librosPrestados = librosPrestados;
     }
 
-    // Métodos sencillos para simular préstamo (no usados en la entrega si no quieres)
+    // Métodos sencillos para simular préstamo (no usados en la entrega )
     public void prestarLibro(Libro libro) {
         this.librosPrestados.add(libro);
     }
@@ -46,3 +46,4 @@ public class Usuario {
         this.librosPrestados.remove(libro);
     }
 }
+
